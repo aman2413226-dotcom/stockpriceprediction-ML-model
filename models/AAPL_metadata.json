@@ -1,0 +1,6 @@
+{
+    "ticker": "AAPL",
+    "best_model": "Extra Trees",
+    "rmse": 0.02281025836153002,
+    "mae": 0.018048290462856043
+}
